@@ -26,4 +26,4 @@ Once the pre-requisites are met, clone the repository and type `vagrant up`. The
 ### Credit
 Credit goes to the people behind [DVWA](http://www.dvwa.co.uk/), [Mutillidae](https://sourceforge.net/projects/mutillidae/), and [WebGoat](https://github.com/WebGoat/WebGoat/wiki). 
 
-# Have Fun hacking (and learning) web applications. 
+# Have Fun hacking (and learning) web applications security. 
