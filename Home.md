@@ -9,4 +9,8 @@ Web-Vuln is an intentionally vulnerable virtualbox image DVWA, Mutillidae 2, and
   - Plugins: `vagrant-reload` and `vagrant-vbguest`
 
 ### Limitations
-The current version is only tested on a Linux host and have not been tested on a Windows host.
+The current version is only tested on a Linux host and have not been tested on a Windows host. Barring no errors, an ubuntu based cli virtualbox with hostname `web-vuln` will be provisioned with three intentionally vulnerable web applications. Note: `web-vuln` does not have a GUI interface (and is not intended to be used either).
+
+### Installation
+Once the pre-requisites are met, clone the repository and type `vagrant up`. 
+
